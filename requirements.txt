@@ -1,0 +1,6 @@
+# Fichero: requirements.txt
+
+Flask
+Pillow
+gunicorn
+ffmpeg-python

@@ -1,0 +1,4 @@
+# Fichero: nixpacks.toml
+
+[phases.setup]
+pkgs = ["ffmpeg"]
